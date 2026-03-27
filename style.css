@@ -1,0 +1,103 @@
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Bhaiksuki&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+body{
+    font-family: Roboto;
+    background-color: #151414;
+    color: white;
+}
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+section{
+    padding: 20px 0px;
+}
+#protiflio{
+    background-color: #151414;
+    color: white;
+}
+h2{
+    color: #4fc425;
+    margin-bottom: 20px;
+    font-size: 40px;
+    text-align: center;
+    justify-content: center;
+}
+#portfolio h2{
+    text-align: center;
+    margin-bottom: 50px;
+}
+.projects{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    grid-gap: 40px;
+}
+.project img{
+    width: 100%;
+    border-radius: 6px;
+    transition: transform 1s;
+}
+.project{
+    background-color: #262626;
+    border-radius: 12px;
+    padding: 40px;
+    position: relative;
+    overflow: hidden;
+    transition: 1s;
+}
+.layer{
+    width: 100%;
+    height: 0px;
+    border-radius: 12px;
+    padding: 0 15px;
+    text-align: center;
+    position: absolute;
+    bottom: 0px;
+    left: 0px;
+    background: linear-gradient(rgba(0,0,0,6),#4fc425);
+    transition: height 1s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    overflow: hidden;
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+.layer p{
+    font-weight: 400;
+}
+.layer a{
+    margin-top: 30px;
+    color: #262626;
+    text-decoration: underline;
+    font-size: 18px;
+    line-height: 60px;
+    background-color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    text-align: center;
+}
+.project:hover img{
+    transition: scale(1.1);
+}
+.project:hover .layer{
+    height: 100%;
+}
+.project a{
+    background-color: aliceblue;
+    margin: 20px;
+    color: black;
+}
+#protfolio .btn{
+    box-shadow: rgba(0, 0, 0, 0.4)0px 2px 4px, rgba(0, 0, 0, 0.3)0px 7px 13px-3px, rgba(0, 0, 0, 0.2)0px -3px 0px inset;
+}
+#protfolio .btn:hover{
+    box-shadow: rgb(204, 219, 232)3px 6px 0px inset, rgba(255, 255, 255, 0.5)-3px -3px 6px 1px inset;
+}
